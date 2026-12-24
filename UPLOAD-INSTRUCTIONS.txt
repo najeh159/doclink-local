@@ -1,0 +1,28 @@
+DOCLink Local - phone upload bundle
+
+This ZIP contains replacement/addition files only. It does not contain doclink.py,
+test_doclink.py, requirements.txt, or LICENSE; keep those existing repository files.
+
+Upload these paths into the ROOT of your repository, preserving the folders:
+
+1. README.md
+   Replace the existing README.md.
+
+2. pyproject.toml
+   Add this new file.
+
+3. .gitignore
+   Add this new file (or merge these entries into an existing .gitignore).
+
+4. .github/workflows/tests.yml
+   Add this new file and preserve the directory structure.
+
+IMPORTANT:
+- Keep your existing LICENSE file. It currently has placeholder copyright details;
+  resolve those separately before publishing a release.
+- This workflow installs the package and runs unittest discovery. Check the Actions
+  tab after committing; fix any failure before merging.
+- The package metadata assumes doclink.py exposes a main() function and that the
+  existing CLI supports --help, as in the repository version reviewed.
+- Do not publish to PyPI until the build and installed `doclink` command have been
+  tested successfully.
